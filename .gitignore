@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+
+# Generated PDF files
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
